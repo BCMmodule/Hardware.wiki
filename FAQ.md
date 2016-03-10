@@ -31,3 +31,6 @@ Storage: 5 to 95% r. H. non cond.
 
 ## 10. What about shipment to USA?
 Shipment of BeagleCore™ BCM1 and BCS1 to the United States of Ameria (USA) can be made solely through [Rapid Electronics](http://www.rapidonline.com/beaglecore) as part of the Conrad Group.
+
+#11. What is the power supply needed for BeagleCore™ BCM1?
+The voltage supply for BeagleCore™ BCM1 is 5V DC +/- 5%.
