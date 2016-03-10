@@ -30,4 +30,4 @@ Operating: 10 to 90% r. H. non cond.
 Storage: 5 to 95% r. H. non cond.
 
 ## 10. What about shipment to USA?
-Shipment of BeagleCore™ BCM1 and BCS1 to the United States of Ameria (USA) can be made solely through Rapid Electronics as part of the Conrad Group.
+Shipment of BeagleCore™ BCM1 and BCS1 to the United States of Ameria (USA) can be made solely through [Rapid Electronics](http://www.rapidonline.com/beaglecore) as part of the Conrad Group.
