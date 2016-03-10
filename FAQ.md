@@ -4,7 +4,7 @@
 Initially the unit price will be 55 USD for the BeagleCore™ BCM1 module and 129 USD for the BCS1 Starter-Kit.
 
 ## 2. Where can I get the BeagleCore™ and when?
-The BeagleCore™ module and Starter-Kit will be sold through Conrad Electronics from April 2016 on.
+The BeagleCore™ module and Starter-Kit will be sold through [Conrad Electronic](http://www.conrad.com) from April 2016 on.
 
 ## 3. Will BeagleCore™ be open source hardware?
 Yes. We strongly believe in the power of open source and we heavily rely on open source solutions when it comes to software. So we decided to pay back to the community.
@@ -32,5 +32,5 @@ Storage: 5 to 95% r. H. non cond.
 ## 10. What about shipment to USA?
 Shipment of BeagleCore™ BCM1 and BCS1 to the United States of Ameria (USA) can be made solely through [Rapid Electronics](http://www.rapidonline.com/beaglecore) as part of the Conrad Group.
 
-#11. What is the power supply needed for BeagleCore™ BCM1?
+##11. What is the power supply needed for BeagleCore™ BCM1?
 The voltage supply for BeagleCore™ BCM1 is 5V DC +/- 5%.
