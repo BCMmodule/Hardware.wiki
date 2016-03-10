@@ -11,4 +11,7 @@ This wiki serves as a hub for all developments, information and links around Bea
 * Read more about the history of BeagleCore and how it came alive.
 
 ## Licence
-![Creative Commons CC-BY-SA 3.0 Licence](http://beaglecore.com/img/cc-by-sa_88x31.png)BeagleCore™ is built upon the Open Hardware Schematics of BeagleBone Black which has been created and published by the BeagleBoard.org Foundation. Just like the BeagleBone Black the BeagleCore™ is published under [Creative Commons (CC-BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
+
+![Creative Commons CC-BY-SA 3.0 Licence](http://beaglecore.com/img/cc-by-sa_88x31.png)
+
+BeagleCore™ is built upon the Open Hardware Schematics of BeagleBone Black which has been created and published by the BeagleBoard.org Foundation. Just like the BeagleBone Black the BeagleCore™ is published under [Creative Commons (CC-BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
