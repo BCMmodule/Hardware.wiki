@@ -1,6 +1,6 @@
 # Frequently Asked Questions (FAQ)
 
-1. ## What is the price for BeagleCore™?
+## 1. What is the price for BeagleCore™?
 Initially the unit price will be 55 USD for the BeagleCore™ BCM1 module and 129 USD for the BCS1 Starter-Kit.
 
 2. ## Where can I get the BeagleCore™ and when?
