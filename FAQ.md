@@ -9,8 +9,8 @@ The BeagleCore™ module and Starter-Kit will be sold through [Conrad Electronic
 ## 3. Will BeagleCore™ be open source hardware?
 Yes. We strongly believe in the power of open source and we heavily rely on open source solutions when it comes to software. So we decided to pay back to the community.
 
-## 4. Will the baseboard for BeagleCore™ be Open-Source?
-Yes. Same as with the BeagleCore™.
+## 4. Will the BCS1 for BeagleCore™ be Open-Source?
+Yes. Same as with the BeagleCore™ BCM1.
 
 ## 5. What kind of connectors are used to connect the core to the baseboard?
 The BeagleCore™ will be soldered right on your custom baseboard. This will make the connection very reliable and cost effective. It also means that the soldering has to be executed by a professional EMS company or by an experienced soldering technician. This package is called Land Grid Array (LGA) package, such as [shown here](http://beaglecore.com/img/soldering.jpg).
