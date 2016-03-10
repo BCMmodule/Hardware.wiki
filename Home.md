@@ -6,7 +6,7 @@ BeagleCore™ is a miniaturized computer module for industrial or commercial app
 
 This wiki serves as a hub for all developments, information and links around BeagleCore. We would like to encourage you to engage in the [BeagleBone Community](http://beagleboard.org/Community). While you are here you can:
 
-* Read our FAQ to find answers to the most common questions.
+* [Read our FAQ](https://github.com/BeagleCore/Hardware/wiki/FAQ) to find answers to the most common questions.
 * Look at some projects already using BeagleCore.
 * Read more about the history of BeagleCore and how it came alive.
 
