@@ -1,5 +1,8 @@
 # Frequently Asked Questions (FAQ)
 
+## 0. Does the BeagleCore™ BCM1 support feature XYZ better than BeagleBone Black / BeagleBone Green?
+We have created the BeagleCore™ to be as compatible as possible with the BeagleBone Black. One of the key benefits of the BeagleCore™ BCM1 however is, that you can build your own PCB and thus implement features and workarounds not supported by the original BeagleBone Black. The only thing we can therefore refer to is the pinout of the BeagleCore™ BCM1 which shows in detail the features and possibilities of implementing the BeagleCore™ module and the feature-set supported.
+
 ## 1. What is the price for BeagleCore™?
 Initially the unit price will be 55 USD for the BeagleCore™ BCM1 module and 129 USD for the BCS1 Starter-Kit.
 
