@@ -46,3 +46,6 @@ We aim at long-term availability and rely on the information we get from the man
 
 ## 14. Is it possible to use Gigabit Ethernet with the BeagleCore BCM1?
 Yes. If you want to get Gigabit Ethernet working on port 1 all signals to support RGMII [are available](http://processors.wiki.ti.com/images/1/12/SK_V1_2A_System_View.jpg). If you choose a proper PHY you should be able to get 10/1000/1000 Mbit working though there might be some limitations to the real speed due to software-limitations and processor speed. Please be aware that the BeagleCore BCS1 only supports 10/100 Mbit due to design-restrictions on the original BeagleBone Black.
+
+## 15. Does the BeagleCore act / work like the BeagleBone Black (BBB)?
+Absolutely! One of the key-advantages of the BeagleCore is its compatibility with the BeagleBone Black - be it software or hardware. If it runs on a BeagleBone Black, it will also run on a BeagleCore.
