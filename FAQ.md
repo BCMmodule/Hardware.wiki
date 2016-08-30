@@ -49,3 +49,6 @@ Yes. If you want to get Gigabit Ethernet working on port 1 all signals to suppor
 
 ## 15. Does the BeagleCore act / work like the BeagleBone Black (BBB)?
 Absolutely! One of the key-advantages of the BeagleCore is its compatibility with the BeagleBone Black - be it software or hardware. If it runs on a BeagleBone Black, it will also run on a BeagleCore.
+
+## 16. We noticed that the internal eMMC is not mounted by the operating system. What do we need to do?
+We did not partition the internal eMMC which usually comes ext4 formatted on the BeagleBone Black. Therefore we recommend booting a Linux system from SD-card and then partition the internal eMMC as required. Since we are aware that not all of our clients want to run a Linux system we did not partition the eMMC in advance so to cause no additional trouble.
