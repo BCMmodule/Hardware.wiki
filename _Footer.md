@@ -1,1 +1,1 @@
-If none of the above solves your problem, we recommend checking the [support forums](http://beagleboard.org/Community) for BeagleBone Black for advice on any soft- or hardware related question, since our hardware is fully compatible with the BeagleBone Black.
+If you are looking for support, we recommend checking the [BeagleBone Black forums](http://beagleboard.org/Community) for advice on any soft- or hardware related question, since the BeagleCore is compatible with the BeagleBone Black.
