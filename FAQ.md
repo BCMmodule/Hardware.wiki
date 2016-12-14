@@ -54,4 +54,7 @@ Absolutely! One of the key-advantages of the BeagleCore is its compatibility wit
 We did not partition the internal eMMC which usually comes ext4 formatted on the BeagleBone Black. Therefore we recommend booting a Linux system from SD-card and then partition the internal eMMC as required. Since we are aware that not all of our clients want to run a Linux system we did not partition the eMMC in advance so to cause no additional trouble.
 
 ## 17. When booting the BeagleCore for the first time, the board could not boot the OS. Is there any OS (Linux, etc.) pre-installed on the eMMC yet?
-Since we know that there is no such thing as a standard OS for BeagleCore and many clients have specific needs towards operating system and/or file system, we have no pre-installed OS on the BeagleCore. However we have the Bootloader U-Boot running which you can use to install any OS via supported media (i.e.  microSD, USB, Ethernet).
+Since we know that there is no such thing as a standard OS for BeagleCore and many clients have specific needs towards operating system and/or file system, we have no pre-installed OS on the BeagleCore. However we have the Bootloader U-Boot running which you can use to install any OS via supported media (i.e. microSD, USB, Ethernet).
+
+## 18. Are the PCB-files available in any other format than Altium?
+No. We are fully aware that a lot of developers are either Open Source enthusiasts and thus relying on free software like Eagle or KiCad. However we strongly encourage our community to share their solutions with us to make them available to a wider audience.
