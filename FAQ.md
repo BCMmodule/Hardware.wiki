@@ -42,7 +42,7 @@ Here is a list of countries, that [Conrad](http://www.conrad.com/) (RapidOnline)
 The voltage supply for BeagleCore™ BCM1 is 5V DC +/- 5%.
 
 ## 13. How long are you planning to support the BeagleCore™?
-We aim at long-term availability and rely on the information we get from the manufacturers of key-components (i.e. the processor) which indicate a lifetime of 7+ years at present.
+We aim at long-term availability and rely on the information we get from the manufacturers of key-components (i.e. the processor) which indicate a lifetime of 7+ years (as of 2016).
 
 ## 14. Is it possible to use Gigabit Ethernet with the BeagleCore BCM1?
 Yes. If you want to get Gigabit Ethernet working on port 1 all signals to support RGMII [are available](http://processors.wiki.ti.com/images/1/12/SK_V1_2A_System_View.jpg). If you choose a proper PHY you should be able to get 10/1000/1000 Mbit working though there might be some limitations to the real speed due to software-limitations and processor speed. Please be aware that the BeagleCore BCS1 only supports 10/100 Mbit due to design-restrictions on the original BeagleBone Black.
@@ -54,7 +54,10 @@ Absolutely! One of the key-advantages of the BeagleCore is its compatibility wit
 We did not partition the internal eMMC which usually comes ext4 formatted on the BeagleBone Black. Therefore we recommend booting a Linux system from SD-card and then partition the internal eMMC as required. Since we are aware that not all of our clients want to run a Linux system we did not partition the eMMC in advance so to cause no additional trouble.
 
 ## 17. When booting the BeagleCore for the first time, the board could not boot the OS. Is there any OS (Linux, etc.) pre-installed on the eMMC yet?
-Since we know that there is no such thing as a standard OS for BeagleCore and many clients have specific needs towards operating system and/or file system, we have no pre-installed OS on the BeagleCore. However we have the Bootloader U-Boot running which you can use to install any OS via supported media (i.e. microSD, USB, Ethernet).
+Since we know that there is no such thing as a standard OS for BeagleCore and many clients have specific needs towards operating system and/or file system, we have no pre-installed OS on the BeagleCore. However we have the [Bootloader U-Boot](http://www.denx.de/wiki/U-Boot/WebHome) running which you can use to install any OS via supported media (i.e. microSD, USB, Ethernet).
 
 ## 18. Are the PCB-files available in any other format than Altium?
 No. We are fully aware that a lot of developers are either Open Source enthusiasts and thus relying on free software like Eagle or KiCad. However we strongly encourage our community to share their solutions with us to make them available to a wider audience.
+
+## 19. Do you have any template for connecting the BCM1 to the baseboard?
+Not singled out, but you can have a look at the assemly drawings for BCS1 as well as Footprint and assembly drawing for BCM1. The latter even has a System Reference Manual which covers all the technical details.
