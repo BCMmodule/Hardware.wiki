@@ -59,5 +59,5 @@ Since we know that there is no such thing as a standard OS for BeagleCore and ma
 ## 18. Are the PCB-files available in any other format than Altium?
 No. We are fully aware that a lot of developers are either Open Source enthusiasts and thus relying on free software like Eagle or KiCad. However we strongly encourage our community to share their solutions with us to make them available to a wider audience.
 
-## 19. Do you have any template for connecting the BCM1 to the baseboard?
+## 19. Do you have any template for connecting the BCM1 to a baseboard?
 Not singled out, but you can have a look at the assemly drawings for BCS1 as well as Footprint and assembly drawing for BCM1. The latter even has a System Reference Manual which covers all the technical details.
