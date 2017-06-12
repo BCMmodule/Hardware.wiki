@@ -1,5 +1,11 @@
 # Frequently Asked Questions (FAQ)
 
+Please find below an ever-growing list of frequently asked questions and corresponding answers for the following products:
+
+* [BeagleCore™ BCM1.STR](http://www.beaglecore.com/products/bcm1str.html)
+* [BeagleCore™ BCM1.ETR](http://www.beaglecore.com/products/bcm1etr.html)
+* [BeagleCore™ BCS1 Starter-Kit](http://www.beaglecore.com/products/bcs1str.html)
+
 ## 0. Does the BeagleCore™ BCM1 support feature XYZ better than BeagleBone Black / BeagleBone Green?
 We have created the BeagleCore™ to be as compatible as possible with the BeagleBone Black. One of the key benefits of the BeagleCore™ BCM1 however is, that you can build your own PCB and thus implement features and workarounds not supported by the original BeagleBone Black. The only thing we can therefore refer to is the pinout of the BeagleCore™ BCM1 which shows in detail the features and possibilities of implementing the BeagleCore™ module and the feature-set supported.
 
