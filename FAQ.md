@@ -67,3 +67,6 @@ No. We are fully aware that a lot of developers are either Open Source enthusias
 
 ## 19. Do you have any template for connecting the BCM1 to a baseboard?
 Not singled out, but you can have a look at the assemly drawings for BCS1 as well as Footprint and assembly drawing for BCM1. The latter even has a System Reference Manual which covers all the technical details.
+
+## 20. BeagleBone Black & Green have an EEPROM containing a unique serial number for each device. Is there any unique identifier for BeagleCore BCM1 or a way to set a serial number?
+Just like BeagleBone Black & Green the BeagleCore BCM1 comes with this EEPROM. By using I²C bus you can write your own unique serial numbers to this EEPROM, if needed. However, a unique identifier already existes for each BCM1: The MAC address contained within the processor. You can easily use this as unique identifier / serial number replacement.
