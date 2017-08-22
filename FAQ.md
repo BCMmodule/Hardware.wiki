@@ -74,5 +74,5 @@ Just like BeagleBone Black & Green the BeagleCore BCM1 comes with this EEPROM. B
 ## 21. Do you have figures about power consumption of BeagleCore BCM1?
 Since power consumption depends on lots of different variables such as operating system, peripherals, etc. it is almost impossible to answer this question in general. We always recommend testing power consumption and other important figures with an evaluation board.
 
-# 22. Can I apply baremetal programming to BeagleCore BCM1/BCS1, more specifically using C language?
+## 22. Can I apply baremetal programming to BeagleCore BCM1/BCS1, more specifically using C language?
 Yes. If it can be done on a BeagleBone Black, you can do it on a BeagleCore as well. Fortunately there are lots of useful links out there about this very topic. A good start may be using the [BBB GPIO Library for C](https://goo.gl/adCnn4) or having a look at Derek Molloy's book ["Exploring BeagleBone"](http://exploringbeaglebone.com/chapter5/).
