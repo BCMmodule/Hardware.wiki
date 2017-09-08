@@ -76,3 +76,6 @@ Since power consumption depends on lots of different variables such as operating
 
 ## 22. Can I apply baremetal programming to BeagleCore BCM1/BCS1, more specifically using C language?
 Yes. If it can be done on a BeagleBone Black, you can do it on a BeagleCore as well. Fortunately there are lots of useful links out there about this very topic. A good start may be using the [BBB GPIO Library for C](https://goo.gl/adCnn4) or having a look at Derek Molloy's book ["Exploring BeagleBone"](http://exploringbeaglebone.com/chapter5/).
+
+## 23. What is the difference between BCM1.STR and BCM1.ETR?
+The only difference is the temperature range. While BCM1.STR is suitable for **S**tandard **T**emperature **R**ange (0…60°C), the BCM1.ETR is made for **E**xtended **T**emperature **R**ange (-40…85°C). No other modifications have been made (i.e. eMMC SLC NAND instead of MLC).
