@@ -82,3 +82,6 @@ The only difference is the temperature range. While BCM1.STR is suitable for **S
 
 ## 24. Is it possible to use BeagleCore for EtherCAT, PROFINET, etc. by making use of the PRUs?
 There are several tutorials on the internet dealing with [BeagleBone Black and PRUs](https://www.embeddedrelated.com/showarticle/586.php). Like with any other software: if you can run it on BeagleBone Black, you can run it on a BeagleCore BCM1 as well. In this case, just make sure you grab the [AM335x PRU package for BeagleBoard](https://github.com/beagleboard/am335x_pru_package).
+
+## 25. Does BeagleCore / BBB support realtime (RT-PREEMPT)?
+There are kernel modifications available on the internet, that allow for RT-PREEMPT. Please have a look at [this kernel patch for BBB](https://github.com/brunoluiz/bbb-preempt-rt-kernel-patch) for more information.
