@@ -85,3 +85,6 @@ There are several tutorials on the internet dealing with [BeagleBone Black and P
 
 ## 25. Does BeagleCore / BBB support realtime (RT-PREEMPT)?
 There are kernel modifications available on the internet, that allow for RT-PREEMPT. Please have a look at [this kernel patch for BBB](https://github.com/brunoluiz/bbb-preempt-rt-kernel-patch) for more information.
+
+## 26. Can we address feature XYZ through Eclipse IDE?
+If you can achive the same with a BeagleBone Black, you can do the same with BeagleCore BCM1. Maybe you need to do some minor configuration work in advance, but the BeagleCore BCM1 is fully pin compatible with BeagleBone Black and thus makes developing for BeagleCore a breeze.
