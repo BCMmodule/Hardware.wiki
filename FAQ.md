@@ -88,3 +88,6 @@ There are kernel modifications available on the internet, that allow for RT-PREE
 
 ## 26. Can we address feature XYZ through Eclipse IDE?
 If you can achive the same with a BeagleBone Black, you can do the same with BeagleCore BCM1. Maybe you need to do some minor configuration work in advance, but the BeagleCore BCM1 is fully pin compatible with BeagleBone Black and thus makes developing for BeagleCore a breeze.
+
+## 27. According to your spec it is possible to configure some of the PINs differently, but I can not configure the PINs in Linux. What do I need to do to get it working?
+The spec is correct. Please check the [config-pin tool](https://github.com/cdsteinkuehler/beaglebone-universal-io/blob/master/config-pin) for PIN definition collisions. If the cape-definition is missing, it will result in an error in Linux.
