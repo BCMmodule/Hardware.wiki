@@ -91,3 +91,6 @@ If you can achive the same with a BeagleBone Black, you can do the same with Bea
 
 ## 27. According to your spec it is possible to configure some of the PINs differently, but I can not configure the PINs in Linux. What do I need to do to get it working?
 The spec is correct. Please check the [config-pin tool](https://github.com/cdsteinkuehler/beaglebone-universal-io/blob/master/config-pin) for PIN definition collisions. If the cape-definition is missing, it will result in an error in Linux.
+
+# 28. How do I retrieve the version of the u-boot bootloader on BeagleCore BCM1?
+If you are running Linux you can get the information in runtime by using this command: `grep -a -m2 "U-Boot" /dev/mmcblk0 | tail -n1`.
