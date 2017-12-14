@@ -97,3 +97,6 @@ If you are running Linux you can get the information in runtime by using this co
 
 ## 29. How does the mechanical placement of the BCM1 work on a custom baseboard? How is the calibration done? Do you provide information about reference points on the BCM1?
 There are 4 fiducials on the topside, which can be used for the correct placement (measurement). For further information please have a look at [the PDF file](https://github.com/BeagleCore/Hardware/blob/master/BCM1/BeagleCore-BCM1-Fiducials-and-Placement.pdf) with a visualization.
+
+## 30. How many soldering cycles (for rework) does the BCM1 still allow for?
+We recommend _**ONLY ONE**_ rework cycle. Each BCM1 would have had two soldering cycles then which is best-practice for two-sided modules.
