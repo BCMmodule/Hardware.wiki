@@ -100,3 +100,6 @@ There are 4 fiducials on the topside, which can be used for the correct placemen
 
 ## 30. How many soldering cycles (for rework) does the BCM1 still allow for?
 We recommend _**ONLY ONE**_ rework cycle. Each BCM1 would have had two soldering cycles then which is best-practice for two-sided modules.
+
+## 31. What is the exact height of the BCM1 and how does it vary?
+The BCM1 is 3.6mm high with a maximum tolerance of 3/10.
