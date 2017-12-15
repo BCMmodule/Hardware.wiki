@@ -103,3 +103,6 @@ We recommend _**ONLY ONE**_ rework cycle. Each BCM1 would have had two soldering
 
 ## 31. What is the exact height of the BCM1 and how does it vary?
 The BCM1 is 3.6mm high with a maximum tolerance of 3/10.
+
+## 32. Does the BCM1 operate stable with a supply voltage of 4.5V?
+Yes, but there could be problems with connected USB devices.
