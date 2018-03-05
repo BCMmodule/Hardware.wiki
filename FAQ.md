@@ -15,11 +15,11 @@ Initially the unit price will be 55 USD for the BeagleCore™ BCM1 module and 12
 ## 2. Where can I get the BeagleCore™ and when?
 The BeagleCore™ module and Starter-Kit will be sold through [Conrad Electronic](http://www.conrad.com) from April 2016 on.
 
-## 3. Will BeagleCore™ be open source hardware?
+## 3. Will BeagleCore™ BCM1 and BCS1 be open source hardware?
 Yes. We strongly believe in the power of open source and we heavily rely on open source solutions when it comes to software. So we decided to pay back to the community.
 
-## 4. Will the BCS1 for BeagleCore™ be Open-Source?
-Yes. Same as with the BeagleCore™ BCM1.
+## 4. How long will BCM1 be available?
+We guarantee a long-term availability (production lifecycle) of BeagleCore BCM1 until December 31, 2023 at minimum.
 
 ## 5. What kind of connectors are used to connect the core to the baseboard?
 The BeagleCore™ will be soldered right on your custom baseboard. This will make the connection very reliable and cost effective. It also means that the soldering has to be executed by a professional EMS company or by an experienced soldering technician. This package is called Land Grid Array (LGA) package, such as [shown here](http://beaglecore.com/img/soldering.jpg).
