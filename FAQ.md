@@ -106,3 +106,6 @@ The BCM1 is 3.6mm high with a maximum tolerance of 3/10.
 
 ## 32. Does the BCM1 operate stable with a supply voltage of 4.5V?
 Yes, but there could be problems with connected USB devices.
+
+## 33. How do I install an OS, if SDIO interface is occupied? Is there a way to install via USB?
+If SDIO interface is unavailable, you can use USB1. There is a guide on [how to flash BBB via USB](https://github.com/ungureanuvladvictor/BBBlfs) that is very helpful.
