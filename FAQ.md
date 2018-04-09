@@ -109,3 +109,11 @@ Yes, but there could be problems with connected USB devices.
 
 ## 33. How do I install an OS, if SDIO interface is occupied? Is there a way to install via USB?
 If SDIO interface is unavailable, you can use USB1. There is a guide on [how to flash BBB via USB](https://github.com/ungureanuvladvictor/BBBlfs) that is very helpful.
+
+## 34. Do I need to place capacitors on the baseboard?
+Yes, there are two capacitors needed: C200 (VDD_MPU) and C201 (VDD_PLL). Please have a look at the [schematics for BCS1](https://github.com/BeagleCore/Hardware/blob/master/BCS1/Schematic%20Prints_BCS1_BB116a_REV2.3.PDF) where you will find detailed information on how to place the BCM1 module onto your baseboard on page 4.
+
+## 35. Why does the BCM1 have two 3.3V rails?
+When we created BCM1 and BCS1 we strictly followed the design of the BeagleBone Black which uses the two 3.3V rails as follows:
+* **VDD_3V3A** for analogue circuit parts (e.g. HDMI clock) 
+* **VDD_3V3B** for peripherals (e.g. microSD)
