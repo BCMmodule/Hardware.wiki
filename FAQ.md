@@ -117,3 +117,6 @@ Yes, there are two capacitors needed: C200 (VDD_MPU) and C201 (VDD_PLL). Please 
 When we created BCM1 and BCS1 we strictly followed the design of the BeagleBone Black which uses the two 3.3V rails as follows:
 * **VDD_3V3A** for analogue circuit parts (e.g. HDMI clock) 
 * **VDD_3V3B** for peripherals (e.g. microSD)
+
+## 36. Does the voltage regulator of the BCS1 (with BCM1 module soldered) break if the board is not shut down properly?
+In theory this could happen when using a long connecting line (inductance) to the power supply in combination with a very low input impedance. This results in a series resonant circuit which can then destroy components on the PCB. The BCS1 does not provide a protective circuit since it just resembles the BeagleBone Black. However, when working with the BCM1, one could create smart solutions to work around this issue.
