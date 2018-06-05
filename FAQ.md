@@ -123,3 +123,6 @@ In theory this could happen when using a long connecting line (inductance) to th
 
 ## 37. Can you recommend a WiFi module to use with BeagleCore BCM1?
 There are different solutions available, but we recommend the [BlueGiga WF111 Wireless Module](https://www.silabs.com/products/wireless/wi-fi/wf111-bluegiga-module) which is also very cost-effective. The biggest advantage of this approach is, that you can use LAN and WiFi at the same time! For testing [you require SDIO](https://www.silabs.com/products/development-tools/wireless/wi-fi/wf111-development-kit) plus a [microSD to SD cable adapter](http://www.delock.de/produkt/61680/merkmale.html?setLanguage=en), since no BeagleBone Cape is available for this solution. Another big plus is the [existing Linux documentation](https://e2e.ti.com/support/embedded/linux/f/354/t/334161).
+
+## 38. How can I distinguish BeagleCore BCM1.STR and ETR modules at a glance?
+The standard temperature range module BCM1.STR comes with an AM3358BZCZ100 processor allowing for 0°C to 90°C whereas the extended temperature range module BCM1.ETR with its AM3358BZCZA100 processor allows for -40°C to 105°C.
