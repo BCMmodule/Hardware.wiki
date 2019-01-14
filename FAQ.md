@@ -128,5 +128,5 @@ There are different solutions available, but we recommend the [BlueGiga WF111 Wi
 The standard temperature range module BCM1.STR comes with an AM3358BZCZ100 processor allowing for 0°C to 90°C whereas the extended temperature range module BCM1.ETR with its AM3358BZCZA100 processor allows for -40°C to 105°C.
 
 ## 39. Are there any paste stencil requirements/recommendations regarding stencil thickness regarding the pad footprint?
-Stencils should be 160 µm instead of 130 µm. This will increase the amount of soldering paste under the BCM1.
+We recommend a paste sheet with a thickness of 160µm and a reduction of the pads of 10%.
 
